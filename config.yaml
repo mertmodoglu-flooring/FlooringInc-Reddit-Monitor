@@ -1,0 +1,38 @@
+reddit:
+  search_subreddit: "all"
+  search_time_filter: "week"
+  results_per_keyword: 100
+
+keywords:
+  # Exact brand matches (always search these)
+  brand:
+    - "FlooringInc"
+    - "Flooring Inc"
+    - "flooringinc.com"
+    - "flooringinc"
+
+  # Product keywords (search these but may need brand context to avoid false positives)
+  products:
+    - "FlooringInc dance flooring"
+    - "FlooringInc garage flooring"
+    - "FlooringInc rubber flooring"
+    - "FlooringInc foam tiles"
+
+schedule:
+  interval_minutes: 60
+
+notifications:
+  discord:
+    enabled: true
+    webhook_url: ""  # Set in .env
+  slack:
+    enabled: false
+    webhook_url: ""
+  telegram:
+    enabled: false
+    bot_token: ""
+    chat_id: ""
+
+database:
+  path: "seen_posts.db"
+  cleanup_days: 30
